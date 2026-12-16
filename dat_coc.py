@@ -103,7 +103,7 @@ class PreorderList:
             raise IndexError("Chỉ số ngoài phạm vi")
         node = prev.next
         prev.next = node.next
-        
+
         if node is self.tail:
             self.tail = prev
         return node.value
